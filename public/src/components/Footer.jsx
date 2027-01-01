@@ -1,0 +1,6 @@
+import {Gem,Instagram,Facebook,MapPin,Phone,Mail} from "lucide-react";
+export default function Footer(){return <footer className="footer" id="contact"><div className="footer-grid">
+ <div className="footer-brand"><div className="footer-logo"><Gem/> DUBAI JEWELLERS</div><p>Jewellery that celebrates your milestones, memories, and individuality.</p><div className="social-links"><a href="#" aria-label="Instagram"><Instagram/></a><a href="#" aria-label="Facebook"><Facebook/></a></div></div>
+ <div><h3>Explore</h3><a href="/">Home</a><a href="/collections">Collections</a><a href="/featured">Featured pieces</a><a href="/our-story">Our story</a></div>
+ <div><h3>Get in touch</h3><p className="contact-line"><MapPin/> Add your shop address</p><p className="contact-line"><Phone/> Add your phone number</p><p className="contact-line"><Mail/> Add your business email</p></div>
+ </div><div className="footer-bottom"><span>© {new Date().getFullYear()} Dubai Jewellers. All rights reserved.</span><span>Crafted with elegance.</span></div></footer>}
